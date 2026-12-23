@@ -21,8 +21,8 @@ importers:
         specifier: 2.0.0-rc.121
         version: 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@waline/client':
-        specifier: ^3.17.0
-        version: 3.17.0
+        specifier: ^3.18.0
+        version: 3.18.0
       sass-embedded:
         specifier: ^1.109.0
         version: 1.109.0
@@ -34,7 +34,7 @@ importers:
         version: 2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)
       vuepress-theme-hope:
         specifier: 2.0.0-rc.102
-        version: 2.0.0-rc.102(@vuepress/plugin-feed@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-pwa@2.0.0-rc.121(supports-color@8.1.1)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-search@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@waline/client@3.17.0)(markdown-it@14.1.0)(sass-embedded@1.109.0)(sass@1.109.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
+        version: 2.0.0-rc.102(@vuepress/plugin-feed@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-pwa@2.0.0-rc.121(supports-color@8.1.1)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-search@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@waline/client@3.18.0)(markdown-it@14.1.0)(sass-embedded@1.109.0)(sass@1.109.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
 
 packages:
 
@@ -1753,12 +1753,12 @@ packages:
     peerDependencies:
       vue: ^3.5.0
 
-  '@waline/api@1.2.0':
-    resolution: {integrity: sha512-lQ6Kmc714us98pLJofiDo4XaWp2sh5lAjmlZjBBAHB/q3wT40cGIEuND9XgXncYFrXPBAkqofzSlNHJDsm1yDg==}
+  '@waline/api@1.3.0':
+    resolution: {integrity: sha512-fiMc6ffL0GwcU1ZO+o3ugux+p/F6gxHUqNAMcxE3TzZMDxz/pqF5KHP1pQSGI9hiJMwElibyuQnWHq218AZ5ZA==}
     engines: {node: '>=22'}
 
-  '@waline/client@3.17.0':
-    resolution: {integrity: sha512-O4pEOnrFKKlD7O4a/8A4YUmiI44TZT4xn81ET+C+XtEYbl8k/orGrixJYmQ5Ue+sctlUbGG3JdrbFmmZQF96OA==}
+  '@waline/client@3.18.0':
+    resolution: {integrity: sha512-sFDv7CCDF04nfX0MEDZxoCPvMxymdxylqQTptIprEtoJnJOwYwpIqetMIFhlcHREFJXwLij6KQn53SvBR5Ywbg==}
     engines: {node: '>=22'}
 
   '@webc.site/math@0.1.41':
@@ -5255,7 +5255,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@vuepress/plugin-comment@2.0.0-rc.121(@waline/client@3.17.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))':
+  '@vuepress/plugin-comment@2.0.0-rc.121(@waline/client@3.18.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))':
     dependencies:
       '@vuepress/helper': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vueuse/core': 14.3.0(vue@3.5.48)
@@ -5263,7 +5263,7 @@ snapshots:
       vue: 3.5.48
       vuepress: 2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)
     optionalDependencies:
-      '@waline/client': 3.17.0
+      '@waline/client': 3.18.0
     transitivePeerDependencies:
       - typescript
 
@@ -5624,12 +5624,12 @@ snapshots:
     dependencies:
       vue: 3.5.48
 
-  '@waline/api@1.2.0': {}
+  '@waline/api@1.3.0': {}
 
-  '@waline/client@3.17.0':
+  '@waline/client@3.18.0':
     dependencies:
       '@vueuse/core': 15.1.0(vue@3.5.48)
-      '@waline/api': 1.2.0
+      '@waline/api': 1.3.0
       '@webc.site/math': 0.1.41
       autosize: 6.0.1
       marked: 18.4.1
@@ -7481,14 +7481,14 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  vuepress-theme-hope@2.0.0-rc.102(@vuepress/plugin-feed@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-pwa@2.0.0-rc.121(supports-color@8.1.1)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-search@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@waline/client@3.17.0)(markdown-it@14.1.0)(sass-embedded@1.109.0)(sass@1.109.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)):
+  vuepress-theme-hope@2.0.0-rc.102(@vuepress/plugin-feed@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-pwa@2.0.0-rc.121(supports-color@8.1.1)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@vuepress/plugin-search@2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)))(@waline/client@3.18.0)(markdown-it@14.1.0)(sass-embedded@1.109.0)(sass@1.109.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48)):
     dependencies:
       '@vuepress/helper': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-active-header-links': 2.0.0-rc.118(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-back-to-top': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-blog': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-catalog': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
-      '@vuepress/plugin-comment': 2.0.0-rc.121(@waline/client@3.17.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
+      '@vuepress/plugin-comment': 2.0.0-rc.121(@waline/client@3.18.0)(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-copy-code': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-copyright': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
       '@vuepress/plugin-git': 2.0.0-rc.121(vuepress@2.0.0-rc.26(@vuepress/bundler-vite@2.0.0-rc.26(@types/node@25.0.10)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(terser@5.46.0))(supports-color@8.1.1)(vue@3.5.48))
